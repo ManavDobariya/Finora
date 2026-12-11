@@ -9,4 +9,5 @@ storage/
 coverage/
 *.log
 *.tsbuildinfo
+*.pdf
 .DS_Store
