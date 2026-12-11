@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@layer base {
+  /* 1. Velvet Midnight (Canonical FINORA Dark) */
+  :root,
+  [data-theme="midnight-violet"] {
+    --color-canvas: #0B1020;
+    --color-deep: #11182B;
+    --color-card: #151F35;
+    --color-raised: #1B2740;
+    --color-primary: #8065FF;
+    --color-primary-hover: #7052FF;
+    --color-glow: #A895FF;
+    --color-teal: #20C7B0;
+    --color-success: #36B37E;
+    --color-danger: #F16F7A;
+    --color-warning: #E8B45B;
+    --color-text-primary: #F5F7FF;
+    --color-text-secondary: #AAB4C8;
+    --color-text-muted: #71809B;
+    --color-border: #293550;
+    --color-surface-tint: rgba(128, 101, 255, 0.08);
+    --color-ambient: radial-gradient(circle at 18% 10%, rgba(128, 101, 255, 0.14), transparent 45%), radial-gradient(circle at 85% 8%, rgba(32, 199, 176, 0.10), transparent 40%);
+    --color-shadow: rgba(5, 8, 18, 0.55);
+    color-scheme: dark;
+  }
+
+  /* 2. Pure Noir (Perfect OLED Black Theme) */
+  [data-theme="pure-obsidian"] {
+    --color-canvas: #000000;
+    --color-deep: #09090B;
+    --color-card: #111115;
+    --color-raised: #1A1A21;
+    --color-primary: #FFFFFF;
+    --color-primary-hover: #E4E4E7;
+    --color-primary-fg: #09090B;
+    --color-glow: #D4D4D8;
+    --color-teal: #2DD4BF;
+    --color-success: #34D399;
+    --color-danger: #FB7185;
+    --color-warning: #FBBF24;
+    --color-text-primary: #FAFAFA;
+    --color-text-secondary: #A1A1AA;
+    --color-text-muted: #71717A;
+    --color-border: #27272A;
+    --color-surface-tint: rgba(255, 255, 255, 0.05);
+    --color-ambient: radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.06), transparent 42%);
+    --color-shadow: rgba(0, 0, 0, 0.85);
+    color-scheme: dark;
+  }
+
+  /* 3. Pure Alabaster (Perfect Crisp White Theme) */
+  [data-theme="pure-alabaster"] {
+    --color-canvas: #FFFFFF;
+    --color-deep: #F9FAFB;
+    --color-card: #FFFFFF;
+    --color-raised: #F3F4F6;
+    --color-primary: #111827;
+    --color-primary-hover: #1F2937;
+    --color-primary-fg: #FFFFFF;
+    --color-glow: #4F46E5;
+    --color-teal: #0D9488;
+    --color-success: #059669;
+    --color-danger: #DC2626;
+    --color-warning: #D97706;
+    --color-text-primary: #09090B;
+    --color-text-secondary: #4B5563;
+    --color-text-muted: #6B7280;
+    --color-border: #E5E7EB;
+    --color-surface-tint: rgba(17, 24, 39, 0.04);
+    --color-ambient: radial-gradient(circle at 80% 0%, rgba(79, 70, 229, 0.05), transparent 40%);
+    --color-shadow: rgba(15, 23, 42, 0.07);
+    color-scheme: light;
+  }
+
+  /* 4. Cozy Mocha (Warm Espresso & Amber) */
+  [data-theme="warm-espresso"] {
+    --color-canvas: #14100E;
+    --color-deep: #1C1613;
+    --color-card: #241C18;
+    --color-raised: #2F2520;
+    --color-primary: #E8944A;
+    --color-primary-hover: #D98236;
+    --color-primary-fg: #14100E;
+    --color-glow: #F7B77D;
+    --color-teal: #5EC2A6;
+    --color-success: #52C48C;
+    --color-danger: #F07B7B;
+    --color-warning: #F5B951;
+    --color-text-primary: #FBF6F0;
+    --color-text-secondary: #CFC1B4;
+    --color-text-muted: #928173;
+    --color-border: #3A2E28;
+    --color-surface-tint: rgba(232, 148, 74, 0.09);
+    --color-ambient: radial-gradient(circle at 18% 8%, rgba(232, 148, 74, 0.14), transparent 44%), radial-gradient(circle at 82% 12%, rgba(94, 194, 166, 0.08), transparent 40%);
+    --color-shadow: rgba(10, 6, 4, 0.65);
+    color-scheme: dark;
+  }
+
+  /* 5. Matcha Sage (Botanical Calm Dark) */
+  [data-theme="matcha-sage"] {
+    --color-canvas: #0A1411;
+    --color-deep: #0F1E1A;
+    --color-card: #142721;
+    --color-raised: #1C352D;
+    --color-primary: #22C58B;
+    --color-primary-hover: #16A975;
+    --color-primary-fg: #071410;
+    --color-glow: #6EE7B7;
+    --color-teal: #38BDF8;
+    --color-success: #34D399;
+    --color-danger: #FB7185;
+    --color-warning: #FBBF24;
+    --color-text-primary: #EFFBF6;
+    --color-text-secondary: #A9CBC0;
+    --color-text-muted: #6C9285;
+    --color-border: #234339;
+    --color-surface-tint: rgba(34, 197, 139, 0.09);
+    --color-ambient: radial-gradient(circle at 20% 8%, rgba(34, 197, 139, 0.13), transparent 44%), radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.08), transparent 40%);
+    --color-shadow: rgba(3, 12, 9, 0.65);
+    color-scheme: dark;
+  }
+
+  /* 6. Soft Mist (Cozy Nordic Light) */
+  [data-theme="nordic-sky"] {
+    --color-canvas: #F2F5FB;
+    --color-deep: #FFFFFF;
+    --color-card: #FFFFFF;
+    --color-raised: #E8EEF8;
+    --color-primary: #5B5FEF;
+    --color-primary-hover: #4A4EE0;
+    --color-primary-fg: #FFFFFF;
+    --color-glow: #7C7FF7;
+    --color-teal: #0EA5E9;
+    --color-success: #16A34A;
+    --color-danger: #E11D48;
+    --color-warning: #D97706;
+    --color-text-primary: #0F172A;
+    --color-text-secondary: #475569;
+    --color-text-muted: #64748B;
+    --color-border: #DBE4F3;
+    --color-surface-tint: rgba(91, 95, 239, 0.07);
+    --color-ambient: radial-gradient(circle at 15% 6%, rgba(91, 95, 239, 0.09), transparent 44%), radial-gradient(circle at 85% 10%, rgba(14, 165, 233, 0.08), transparent 40%);
+    --color-shadow: rgba(15, 23, 42, 0.08);
+    color-scheme: light;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--color-canvas);
+    color: var(--color-text-primary);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    background-image: var(--color-ambient);
+    background-attachment: fixed;
+    color: var(--color-text-primary);
+    transition: background-color 260ms ease, color 260ms ease;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Cozy smooth scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
